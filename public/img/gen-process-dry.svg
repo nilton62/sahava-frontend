@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="26" r="10" fill="#e5b434"/>
+  <g stroke="#e5b434" stroke-width="2.4" stroke-linecap="round">
+    <path d="M32 6v6"/>
+    <path d="M32 40v4"/>
+    <path d="M12 26h6"/>
+    <path d="M46 26h6"/>
+    <path d="M18 12l4 4"/>
+    <path d="M46 12l-4 4"/>
+    <path d="M18 40l4-4"/>
+    <path d="M46 40l-4-4"/>
+  </g>
+  <g stroke="#5f3f25" stroke-width="2.4" stroke-linecap="round">
+    <path d="M10 55h44"/>
+    <path d="M17 55v-7"/>
+    <path d="M32 55v-7"/>
+    <path d="M47 55v-7"/>
+  </g>
+</svg>

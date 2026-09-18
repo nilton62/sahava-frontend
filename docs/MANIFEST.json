@@ -1,0 +1,27 @@
+{
+  "project": "Sahava App",
+  "mode": "greenfield rebuild",
+  "stack": [
+    "React",
+    "TypeScript",
+    "Supabase"
+  ],
+  "directories": [
+    "00-governance",
+    "01-product",
+    "02-domain",
+    "03-architecture",
+    "04-database",
+    "05-security",
+    "06-api",
+    "07-frontend",
+    "08-admin",
+    "09-integrations",
+    "10-migration-data",
+    "11-seo-content",
+    "12-testing",
+    "13-devops",
+    "14-delivery"
+  ],
+  "markdown_files": 65
+}
